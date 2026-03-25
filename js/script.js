@@ -17,9 +17,13 @@ const FILESYSTEM = {
         type: "folder",
         icon: "https://cdn-icons-png.flaticon.com/512/3767/3767084.png", // Folder icon
         content: [
-            { name: "anne_amalie.png", type: "image", src: "assets/receipts/anne_amalie.png" },
+            { name: "anne_amalie1.png", type: "image", src: "assets/receipts/anne_amalie1.png" },
+            { name: "anne_amalie2.png", type: "image", src: "assets/receipts/anne_amalie2.png" },
             { name: "jens_soren.png", type: "image", src: "assets/receipts/jens_soren.png" },
-            { name: "farah_unknown.png", type: "image", src: "assets/receipts/farah_unknown.png" },
+            { name: "jens_soren_mobilepay.png", type: "image", src: "assets/receipts/jens_soren_mobilepay.png" },
+            { name: "farah_jens1.png", type: "image", src: "assets/receipts/farah_unknown1.png" },
+            { name: "farah_jens2.png", type: "image", src: "assets/receipts/farah_unknown2.png" },
+            { name: "farah_jens3.png", type: "image", src: "assets/receipts/farah_unknown3.png" },
             { name: "notes.txt", type: "text", content: "Det er utroligt, hvad folk efterlader af digitale spor, når de tror, ingen kigger. Anne Amalie er særligt uforsigtig. Jens Søren er bare... forudsigelig. Farah er en udfordring, men alle har en pris. Eller en hemmelighed." },
             { name: "Archive", type: "locked-folder", password: CONFIG.archivePassword, content: [
                 { name: "blueprint.png", type: "image", src: "assets/receipts/blueprint.png" },
