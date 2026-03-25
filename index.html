@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daniel's Computer</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Låseskærm -->
+    <div id="lock-screen" class="screen">
+        <div class="lock-overlay">
+            <div class="user-profile">
+                <div class="profile-pic-container">
+                    <img src="assets/profile/daniel_profile.png" alt="Daniel" id="profile-pic" onerror="this.src='https://via.placeholder.com/150/555555/ffffff?text=D1NI5L'">
+                </div>
+                <h1 id="user-name">D1NI5L</h1>
+                <div class="login-container">
+                    <input type="password" id="login-password" placeholder="Indtast adgangskode" autofocus>
+                    <button id="login-btn">→</button>
+                </div>
+                <div id="login-error" class="error-msg">Forkert adgangskode. Prøv igen.</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Skrivebord (Desktop) -->
+    <div id="desktop" class="screen hidden">
+        <div class="desktop-icons" id="desktop-icons">
+            <!-- Ikoner genereres via JS -->
+        </div>
+
+        <!-- Window Container (Hvor vinduer åbnes) -->
+        <div id="window-container" class="hidden">
+            <div id="window" class="mac-window">
+                <div class="window-header">
+                    <div class="window-controls">
+                        <button class="control close" id="window-close-btn"></button>
+                        <button class="control minimize"></button>
+                        <button class="control maximize"></button>
+                    </div>
+                    <div class="window-title" id="window-title">Mappe</div>
+                </div>
+                <div class="window-body" id="window-content">
+                    <!-- Indhold genereres via JS -->
+                </div>
+            </div>
+        </div>
+        
+        <!-- Password Modal til låste mapper -->
+        <div id="password-modal" class="modal hidden">
+            <div class="modal-content">
+                <h3>Låst element</h3>
+                <p>Indtast adgangskode:</p>
+                <input type="password" id="modal-password-input">
+                <div class="modal-actions">
+                    <button id="modal-cancel">Annuller</button>
+                    <button id="modal-confirm">Lås op</button>
+                </div>
+                <div id="modal-error" class="error-msg">Forkert kode.</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
